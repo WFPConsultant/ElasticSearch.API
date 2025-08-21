@@ -1,0 +1,15 @@
+@ElasticSearch.API_HostAddress = http://localhost:8080
+
+GET {{ElasticSearch.API_HostAddress}}/weatherforecast/
+Accept: application/json
+###
+
+
+GET {{ElasticSearch.API_HostAddress}}/api/Documents/1
+Accept: application/json
+###
+
+
+
+GET {{ElasticSearch.API_HostAddress}}/api/Documents
+Accept: application/json
